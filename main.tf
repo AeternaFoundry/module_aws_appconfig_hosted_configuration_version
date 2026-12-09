@@ -7,5 +7,6 @@ resource "aws_appconfig_hosted_configuration_version" "appconfig_hosted_configur
   content_type             = each.value.content_type
   description              = each.value.description
   region                   = each.value.region
+  version_label            = each.value.version_label
 }
 
